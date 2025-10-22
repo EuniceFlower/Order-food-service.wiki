@@ -1,1 +1,1 @@
-Tekae my hand
+Take my hand
