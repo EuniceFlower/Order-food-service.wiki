@@ -1,1 +1,1 @@
-Todos los derechos reservados @Perú
+Hola soy un sidebar
